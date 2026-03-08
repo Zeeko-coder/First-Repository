@@ -1,0 +1,20 @@
+{
+    "users": [
+        {
+            "username": "mel",
+            "password": "$2y$10$CEI34ognM74HhwLUusDcTugCjoNPw89PXNLxrkoQOv27MrZNXpXbW"
+        },
+        {
+            "username": "jo",
+            "password": "$2y$10$zuztXq9a6h16yte9H5hHye6vYphP536h9KeWZe3qSbAup75ndmOU6"
+        },
+        {
+            "username": "neo",
+            "password": "$2y$10$HuqcysDlvfP49LLBqtecDeihWaJf9AD4gir.jpnoHVF5cuviCqYkm"
+        },
+        {
+            "username": "",
+            "password": "$2y$10$01nthddBxLMPsIF0H\/4TR.ts9ulDwaTK368XtTN.T1Hv7iK27HOcq"
+        }
+    ]
+}
